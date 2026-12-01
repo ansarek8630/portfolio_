@@ -5,145 +5,184 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mohammed Ansar EK | Flutter Developer in Dubai</title>
 <meta name="description" content="Flutter developer with 3+ years building production apps: Riverpod, Bloc, Firebase, REST and WebSockets. Based in Dubai, available for immediate joining.">
+<meta property="og:title" content="Mohammed Ansar EK | Flutter Developer">
+<meta property="og:description" content="Production Flutter apps on Google Play and the App Store. Dubai, UAE.">
+<meta name="theme-color" content="#08090D">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" href="https://img.icons8.com/color/96/flutter.png">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<div class="glow" id="glow" aria-hidden="true"></div>
 
-<nav class="nav" id="nav">
-  <div class="container nav-container">
-    <a href="#top" class="logo">Ansar<span>.</span></a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#projects">Work</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="https://www.linkedin.com/in/mohammed-ansar-ek-4b40a629b/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a></li>
-      <li><a href="#contact" class="nav-cta">Hire me</a></li>
-    </ul>
-    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
-  </div>
+<nav class="nav" id="nav" aria-label="Main">
+  <a href="#top" class="logo">Ansar<i>.</i></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#top">Home</a></li><li><a href="#about">About</a></li><li><a href="#ai">AI</a></li><li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
 </nav>
 
 <header class="hero" id="top">
-  <div class="container hero-wrapper">
-    <div class="hero-content">
-      <p class="badge"><span class="badge-dot"></span>Available for immediate joining in Dubai</p>
-      <h1>I build Flutter apps that ship and scale.</h1>
-      <p class="lead">I'm <strong>Mohammed Ansar EK</strong>, a Flutter developer with 3+ years of experience in e-commerce, CRM and construction apps. Clean architecture, Riverpod/Bloc, Firebase and real-time APIs.</p>
-      <div class="hero-cta">
-        <a href="mailto:mohammedansarek@gmail.com" class="btn btn-primary">Email me</a>
-        <a href="#projects" class="btn btn-secondary">See my apps</a>
-        <a href="https://www.linkedin.com/in/mohammed-ansar-ek-4b40a629b/" class="btn btn-secondary" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="wrap hero-wrap">
+    <div class="hero-copy">
+      <p class="status"><span class="dot"></span>Available for immediate joining in Dubai</p>
+      <h1>Mohammed Ansar EK</h1>
+      <p class="role">AI-Driven Software Engineer | Flutter Developer | Mobile Application Engineer</p>
+      <p class="lead">Software engineer with 3+ years building cross-platform mobile apps. I combine <b>Flutter</b>, clean architecture, <b>Firebase</b>, REST and real-time APIs with <b>AI-assisted workflows</b> to plan, build and ship faster.</p>
+      <div class="cta-row">
+        <a href="#projects" class="btn btn-main magnetic">Explore My Work</a>
+        <a href="#contact" class="btn btn-ghost magnetic">Let's Connect</a>
       </div>
-      <ul class="hero-meta">
-        <li><i class="fas fa-location-dot"></i> Dubai, UAE</li>
-        <li><i class="fas fa-phone"></i> +971 508452346</li>
-        <li><a href="https://www.linkedin.com/in/mohammed-ansar-ek-4b40a629b/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
-      </ul>
     </div>
-    <div class="hero-image">
-      <div class="phone">
-        <img src="assets/new.jpeg" alt="Mohammed Ansar EK" class="profile-img">
+    <div class="hero-visual" id="heroVisual">
+      <div class="layer" data-d="-1.5"><div class="portrait-glow" aria-hidden="true"></div></div>
+      <div class="layer" data-d="1">
+        <figure class="portrait" data-m>
+          <div class="portrait-inner"><picture><source srcset="assets/portrait.webp" type="image/webp"><img src="assets/portrait.jpg" width="960" height="960" alt="Portrait of Mohammed Ansar EK"></picture></div>
+        </figure>
       </div>
-      <div class="chip chip-a"><i class="fas fa-mobile-screen"></i> Flutter &amp; Dart</div>
-      <div class="chip chip-b"><i class="fas fa-layer-group"></i> Clean Architecture</div>
+      <div class="layer abs" data-d="2.6"><span class="pbadge b1" data-m><i></i>Flutter Developer</span></div>
+      <div class="layer abs" data-d="3.4"><span class="pbadge b2" data-m>Building Cross-Platform Experiences</span></div>
     </div>
   </div>
 </header>
 
-<div class="stats">
-  <div class="container stats-grid">
-    <div><b>3+</b><span>years in production Flutter</span></div>
-    <div><b>3</b><span>apps live on Play Store and App Store</span></div>
-    <div><b>15+</b><span>CRM features delivered</span></div>
-    <div><b>CI/CD</b><span>GitHub Actions, Azure DevOps</span></div>
-  </div>
-</div>
-
-<section id="projects" class="projects">
-  <div class="container">
-    <h2 class="section-title">Production apps</h2>
-    <p class="section-sub">Published on Google Play and the App Store.</p>
-    <div class="project-grid">
-      <article class="project-card">
-        <div class="project-image"><img src="assets/duk.jpeg" alt="Dukakeen: E-commerce" loading="lazy"></div>
-        <div class="project-content">
-          <h3>Dukakeen: E-commerce</h3>
-          <p class="stack">Flutter · Riverpod · Clean Architecture · REST</p>
-          <p>Built from scratch for Android and iOS. Presentation, domain and data layers, with product listing, cart and order modules.</p>
-          <div class="tags"><span>Riverpod</span><span>REST API</span><span>Clean Arch</span></div>
-          
-        </div>
-      </article>
-
-      <article class="project-card">
-        <div class="project-image"><img src="assets/log.jpeg" alt="Login2Pro: CRM" loading="lazy"></div>
-        <div class="project-content">
-          <h3>Login2Pro: CRM</h3>
-          <p class="stack">Flutter · Firebase · WebSockets · Bloc/GetX</p>
-          <p>Cross-platform CRM with REST integration and WebSocket-powered real-time dashboards. Reusable custom widgets; I handled publishing and updates on both stores.</p>
-          <div class="tags"><span>WebSockets</span><span>Firebase</span><span>Bloc</span></div>
-          <div class="store-links"><a class="store-btn" href="https://play.google.com/store/search?q=login2+pro&c=apps&hl=en" target="_blank" rel="noopener"><i class="fab fa-google-play"></i> Google Play</a><a class="store-btn" href="https://apps.apple.com/us/app/login2-pro/id6477484804" target="_blank" rel="noopener"><i class="fab fa-apple"></i> App Store</a></div>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <div class="project-image"><img src="assets/site.jpeg" alt="Site-720: Construction management" loading="lazy"></div>
-        <div class="project-content">
-          <h3>Site-720: Construction management</h3>
-          <p class="stack">Flutter · Cubit · Firebase · REST</p>
-          <p>Real-time project tracking with authentication modules shared across related apps. Built with designers and backend developers in Agile sprints.</p>
-          <div class="tags"><span>Cubit</span><span>Firebase</span><span>Auth</span></div>
-          <div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.site720.supervisor&hl=en" target="_blank" rel="noopener"><i class="fab fa-google-play"></i> Google Play</a><a class="store-btn" href="https://apps.apple.com/us/app/site720/id6745317684" target="_blank" rel="noopener"><i class="fab fa-apple"></i> App Store</a></div>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <div class="project-image"><img src="assets/homes.jpeg" alt="Homes4: Construction workflow" loading="lazy"></div>
-        <div class="project-content">
-          <h3>Homes4: Construction workflow</h3>
-          <p class="stack">Flutter · GetX · Firebase</p>
-          <p>Responsive UI for clients and site supervisors with real-time progress updates. Performance improved through systematic debugging and refactoring.</p>
-          <div class="tags"><span>GetX</span><span>Performance</span></div>
-          <div class="store-links"><a class="store-btn" href="https://play.google.com/store/search?q=homes4&c=apps&hl=en" target="_blank" rel="noopener"><i class="fab fa-google-play"></i> Google Play</a><a class="store-btn" href="https://apps.apple.com/us/app/homes4/id6450980527" target="_blank" rel="noopener"><i class="fab fa-apple"></i> App Store</a></div>
-        </div>
-      </article>
+<section id="about" class="sec">
+  <div class="wrap">
+    <h2>I own the app from first screen to store release.</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Mobile developer with 3+ years designing, building, deploying and supporting production Android and iOS apps, with multiple apps published on Google Play and the Apple App Store.</p>
+        <p>I work with product and engineering teams using Clean Architecture and SOLID principles, and handle the full release cycle: CI/CD with GitHub Actions and Azure DevOps, signing, staged rollouts, and post-release support with Firebase Crashlytics. I lead Git branching and code reviews, and deliver against multiple deadlines in Agile teams.</p>
+        <p>I use AI tools such as Claude, Cursor and GitHub Copilot day to day for planning, editing and research, and I review what they produce before it ships.</p>
+        <p>My work covers e-commerce and CRM apps, REST and Firebase integrations, real-time communication with WebSockets and Socket.IO, state management, and performance optimisation.</p>
+        <div class="edu"><b>Diploma in Computer Engineering</b><span>State Board of Technical Education, Kerala, 2017 to 2020</span></div>
+      </div>
+      <div class="stats">
+        <div><b>3+</b><span>years in production Flutter</span></div>
+        <div><b>3</b><span>apps live on Play Store and App Store</span></div>
+        <div><b>15+</b><span>CRM features delivered</span></div>
+        <div><b>CI/CD</b><span>GitHub Actions, Azure DevOps</span></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="experience" class="experience">
-  <div class="container">
-    <h2 class="section-title">Experience</h2>
+<section id="ai" class="sec">
+  <div class="wrap">
+    <h2>Engineering with AI</h2>
+    <p class="sub">The tools in my workflow, and what I use each one for.</p>
+    <div class="ai-grid" id="aiGrid"></div>
+    <h3 class="flow-h">From idea to store release</h3>
+    <ol class="flow" id="flow"></ol>
+    <div class="flow-panel" id="flowPanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="skills" class="sec">
+  <div class="wrap">
+    <h2>The tools I ship with</h2>
+    <div class="filters" id="filters" role="tablist" aria-label="Skill categories"></div>
+    <div class="icon-grid" id="iconGrid"></div>
+  </div>
+</section>
+
+<section id="projects" class="sec">
+  <div class="wrap">
+    <h2>Production apps</h2>
+    <p class="sub">Published on Google Play and the App Store. Hover a card to see what I did.</p>
+    <div class="proj-grid">
+
+      <article class="proj">
+        <div class="proj-img"><img src="assets/log.jpeg" alt="Login2Pro CRM app screens" loading="lazy"></div>
+        <div class="proj-body">
+          <p class="cat">CRM mobile application</p>
+          <h3>Login2Pro</h3>
+          <p>Cross-platform CRM with REST integration and WebSocket-powered real-time dashboards. Reusable custom widgets.</p>
+          <div class="reveal"><p><b>My role:</b> owned about 50% of the codebase, delivered 15+ features (lead tracking, dashboards, customer profiling), and handled publishing and updates on both stores.</p></div>
+          <div class="tags"><span>Flutter</span><span>Firebase</span><span>WebSockets</span><span>Bloc</span><span>GetX</span></div>
+          <div class="links"><a href="https://play.google.com/store/search?q=login2+pro&c=apps&hl=en" target="_blank" rel="noopener">Google Play</a><a href="https://apps.apple.com/us/app/login2-pro/id6477484804" target="_blank" rel="noopener">App Store</a></div>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-img"><img src="assets/duk.jpeg" alt="Dukakeen e-commerce app screens" loading="lazy"></div>
+        <div class="proj-body">
+          <p class="cat">E-commerce mobile application</p>
+          <h3>Dukakeen</h3>
+          <p>Built from scratch for Android and iOS, with presentation, domain and data layers.</p>
+          <div class="reveal"><p><b>My role:</b> designed, built, tested and maintained the app, including product listing, cart and order modules on REST and third-party APIs.</p></div>
+          <div class="tags"><span>Flutter</span><span>Riverpod</span><span>Clean Architecture</span><span>REST</span></div>
+          <div class="links"><a href="https://dukakeen.com" target="_blank" rel="noopener">dukakeen.com</a></div>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-img"><img src="assets/site.jpeg" alt="Site-720 construction management app screens" loading="lazy"></div>
+        <div class="proj-body">
+          <p class="cat">Construction management</p>
+          <h3>Site-720</h3>
+          <p>Real-time project tracking, with authentication modules shared across related apps.</p>
+          <div class="reveal"><p><b>My role:</b> built with designers and backend developers in Agile sprints, using Cubit for state and Firebase for real-time data.</p></div>
+          <div class="tags"><span>Flutter</span><span>Cubit</span><span>Firebase</span><span>REST</span></div>
+          <div class="links"><a href="https://play.google.com/store/apps/details?id=com.site720.supervisor&hl=en" target="_blank" rel="noopener">Google Play</a><a href="https://apps.apple.com/us/app/site720/id6745317684" target="_blank" rel="noopener">App Store</a></div>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-img"><img src="assets/homes.jpeg" alt="Homes4 construction workflow app screens" loading="lazy"></div>
+        <div class="proj-body">
+          <p class="cat">Construction workflow</p>
+          <h3>Homes4</h3>
+          <p>Responsive UI for clients and site supervisors with real-time progress updates.</p>
+          <div class="reveal"><p><b>My role:</b> improved performance through systematic debugging and refactoring.</p></div>
+          <div class="tags"><span>Flutter</span><span>GetX</span><span>Firebase</span></div>
+          <div class="links"><a href="https://play.google.com/store/search?q=homes4&c=apps&hl=en" target="_blank" rel="noopener">Google Play</a><a href="https://apps.apple.com/us/app/homes4/id6450980527" target="_blank" rel="noopener">App Store</a></div>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-img"><img src="assets/emt.png" alt="Eminent app screens" loading="lazy"></div>
+        <div class="proj-body">
+          <p class="cat">Loyalty and rewards (freelance)</p>
+          <h3>Eminent</h3>
+          <p>Loyalty points and prize redemption app, built as a freelance project.</p>
+          <div class="reveal"><p><b>My role:</b> built the app with phone/OTP sign-in and Firestore-backed points and redemptions.</p></div>
+          <div class="tags"><span>Flutter</span><span>Firestore</span><span>Firebase Auth (OTP)</span></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="sec">
+  <div class="wrap">
+    <h2>Experience</h2>
     <div class="timeline">
       <div class="job">
-        <div class="job-when">May 2025 – Apr 2026</div>
-        <div class="job-body">
-          <h3>Flutter Developer</h3>
-          <p class="company">Voyager IT Solutions · Kerala, India</p>
+        <div class="when">May 2025 – Apr 2026</div>
+        <div class="card">
+          <h3>Flutter Developer</h3><p class="co">Voyager IT Solutions, Kerala, India</p>
           <ul><li>Designed, built, tested and maintained Dukakeen, a production e-commerce app for Android and iOS, using Dart, Clean Architecture and Riverpod.</li><li>Developed product listing, cart and order modules on REST and third-party APIs; turned Figma designs into responsive UI after assessing feasibility.</li><li>Worked with product, design and backend teams in Agile sprints; proposed scalable data structures and architecture improvements.</li><li>Fixed issues, optimised performance across device sizes, and documented the work for knowledge transfer.</li></ul>
         </div>
       </div>
-
       <div class="job">
-        <div class="job-when">Jul 2023 – Apr 2025</div>
-        <div class="job-body">
-          <h3>Flutter Developer</h3>
-          <p class="company">Login2 IT Solutions · Kochi, Kerala, India</p>
-          <ul><li>Owned about 50% of a production CRM mobile codebase for Android and iOS and delivered <b>15+ features</b>: lead tracking, real-time dashboards, customer profiling.</li><li>Integrated REST APIs, Firebase (Auth, Firestore, FCM), WebSockets and native plugins for real-time sync and push notifications.</li><li>Ran releases on <b>Google Play Console and App Store Connect</b>: staged rollouts, release notes, post-release support and updates.</li><li>Led Git branching and reviewed teammates' pull requests; worked with product leads, UX/UI and QA in Scrum sprints.</li><li>Wrote unit and widget tests and profiled performance to remove UI jank before each release; resolved issues from crash reports and user feedback.</li></ul>
+        <div class="when">Jul 2023 – Apr 2025</div>
+        <div class="card">
+          <h3>Flutter Developer</h3><p class="co">Login2 IT Solutions, Kochi, Kerala, India</p>
+          <ul><li>Owned about 50% of a production CRM mobile codebase for Android and iOS and delivered 15+ features: lead tracking, real-time dashboards, customer profiling.</li><li>Integrated REST APIs, Firebase (Auth, Firestore, FCM), WebSockets and native plugins for real-time sync and push notifications.</li><li>Ran releases on Google Play Console and App Store Connect: staged rollouts, release notes, post-release support and updates.</li><li>Led Git branching and reviewed teammates' pull requests; worked with product leads, UX/UI and QA in Scrum sprints.</li><li>Wrote unit and widget tests and profiled performance to remove UI jank before each release; resolved issues from crash reports and user feedback.</li></ul>
         </div>
       </div>
-
       <div class="job">
-        <div class="job-when">Aug 2022 – Apr 2023</div>
-        <div class="job-body">
-          <h3>Flutter Developer Intern</h3>
-          <p class="company">Xian Infotech · Malappuram, Kerala, India</p>
+        <div class="when">Aug 2022 – Apr 2023</div>
+        <div class="card">
+          <h3>Flutter Developer Intern</h3><p class="co">Xian Infotech, Malappuram, Kerala, India</p>
           <ul><li>Contributed to 3+ client-facing Flutter apps for billing and service management, using GetX and Cubit.</li><li>Integrated REST APIs and third-party services; built reusable widgets aligned with Material Design.</li><li>Diagnosed performance issues and memory leaks; supported production releases and post-deployment fixes.</li></ul>
         </div>
       </div>
@@ -151,34 +190,17 @@
   </div>
 </section>
 
-<section id="skills" class="skills">
-  <div class="container">
-    <h2 class="section-title">Skills</h2>
-    <div class="skills-grid"><div class="skill-group"><h3>Languages &amp; frameworks</h3><div class="tags"><span>Dart</span><span>Flutter</span><span>TypeScript</span><span>JavaScript</span><span>Kotlin (basic)</span><span>Swift (basic)</span><span>HTML/CSS</span></div></div><div class="skill-group"><h3>Architecture</h3><div class="tags"><span>Clean Architecture</span><span>MVVM</span><span>SOLID</span><span>OOP</span><span>Modular design</span><span>Refactoring</span></div></div><div class="skill-group"><h3>State management</h3><div class="tags"><span>Riverpod</span><span>Bloc</span><span>Cubit</span><span>Provider</span><span>GetX</span></div></div><div class="skill-group"><h3>Integration &amp; data</h3><div class="tags"><span>REST APIs</span><span>WebSockets</span><span>Firebase Auth</span><span>Firestore</span><span>FCM</span><span>Hive</span><span>SQLite</span><span>PostgreSQL (basic)</span></div></div><div class="skill-group"><h3>Release &amp; CI/CD</h3><div class="tags"><span>GitHub Actions</span><span>Azure DevOps</span><span>Play Console</span><span>App Store Connect</span><span>Signing &amp; provisioning</span><span>Staged rollouts</span></div></div><div class="skill-group"><h3>Quality &amp; performance</h3><div class="tags"><span>Unit tests</span><span>Widget tests</span><span>Flutter DevTools</span><span>Profiling</span><span>Crashlytics</span><span>Code review</span></div></div><div class="skill-group"><h3>Tools</h3><div class="tags"><span>Git</span><span>Android Studio</span><span>Xcode</span><span>VS Code</span><span>Figma</span><span>Jira</span><span>Postman</span><span>Agile/Scrum</span><span>Claude</span><span>Cursor</span><span>GitHub Copilot</span></div></div></div>
+<section id="contact" class="sec contact">
+  <div class="wrap">
+    <h2>Have an idea? Let's build something meaningful.</h2>
+    <p class="sub">I'm available to join immediately in Dubai.</p>
+    <div class="socials" id="socials"></div>
+    <a href="mailto:mohammedansarek@gmail.com" class="btn btn-main magnetic">Let's Talk</a>
+    <p class="copy">© 2026 Mohammed Ansar EK</p>
   </div>
 </section>
 
-<section id="about" class="about">
-  <div class="container about-inner">
-    <h2 class="section-title">About</h2>
-    <p>Mobile developer with 3+ years designing, building, deploying and supporting production Android and iOS apps, with multiple apps published on Google Play and the Apple App Store. I work with product and engineering teams using Clean Architecture and SOLID principles, and handle the full release cycle: CI/CD with GitHub Actions and Azure DevOps, signing, staged rollouts, and post-release support with Firebase Crashlytics. I lead Git branching and code reviews, and deliver against multiple deadlines in Agile teams.</p>
-    <div class="edu"><i class="fas fa-graduation-cap"></i><div><b>Diploma in Computer Engineering</b><span>State Board of Technical Education, Kerala · 2017 – 2020</span></div></div>
-  </div>
-</section>
-
-<footer id="contact" class="footer">
-  <div class="container">
-    <h2>Looking for a Flutter developer in Dubai?</h2>
-    <p>I'm available to join immediately.</p>
-    <div class="hero-cta center">
-      <a href="mailto:mohammedansarek@gmail.com" class="btn btn-light">mohammedansarek@gmail.com</a>
-      <a href="tel:+971508452346" class="btn btn-outline"><i class="fas fa-phone"></i> +971 508452346</a>
-      <a href="https://www.linkedin.com/in/mohammed-ansar-ek-4b40a629b/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
-    </div>
-    <p class="copyright">© 2026 Mohammed Ansar EK</p>
-  </div>
-</footer>
-
+<script src="https://cdn.jsdelivr.net/npm/motion@11.18.2/dist/motion.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
